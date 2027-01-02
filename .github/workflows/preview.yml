@@ -9,7 +9,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: Suwannaphum1310/P-BAC
-          ref: 46f4b8296a0beb113daf499b1ad3c0e58e7a0517
+          ref: 73010b1ba8dd8e26dac7e18937e86c8d23596082
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
